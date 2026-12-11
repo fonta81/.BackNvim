@@ -1,6 +1,7 @@
 -- Se usa jk para salir del modo insert
 vim.keymap.set("i", "jk", "<Esc>", { desc = "Salir de Modo Edición" })
 
+-- NOTE: atajos de codium y vscode
 if vim.g.vscode then
   local vscode = require("vscode")
 
@@ -30,3 +31,9 @@ if vim.g.vscode then
     vscode.action("workbench.action.quit")
   end, { desc = "Cerrar VS Code" })
 end
+
+-- NOTE: Atajos propios
+
+vim.keymap.set("n", "<leader>fy", function()
+  Snacks.terminal("yazi")
+end, { desc = "abrir terminal de yazi" })

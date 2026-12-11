@@ -1,3 +1,4 @@
+-- NOTE: config to dashboard
 return {
   "folke/snacks.nvim",
   opts = {

@@ -1,4 +1,5 @@
 return {
+  -- NOTE: smear-cursor
   {
     "sphamba/smear-cursor.nvim",
     opts = {

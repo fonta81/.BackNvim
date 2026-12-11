@@ -2,6 +2,7 @@
 vim.keymap.set("i", "jk", "<Esc>", { desc = "Salir de Modo Edición" })
 
 -- NOTE: atajos de codium y vscode
+
 if vim.g.vscode then
   local vscode = require("vscode")
 

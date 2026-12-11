@@ -1,4 +1,5 @@
 return {
+  -- NOTE: symbols
   {
     "hedyhli/outline.nvim",
     lazy = true,
@@ -8,6 +9,7 @@ return {
     },
     opts = {},
   },
+  -- NOTE: hidden files
   {
     "folke/snacks.nvim",
     opts = {

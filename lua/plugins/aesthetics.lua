@@ -1,5 +1,5 @@
 return {
-  -- NOTE: smear-cursor
+  -- NOTE: smear-cursor(animaciones para el cursor)
   {
     "sphamba/smear-cursor.nvim",
     opts = {

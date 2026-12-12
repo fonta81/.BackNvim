@@ -33,12 +33,17 @@ if vim.g.vscode then
   end, { desc = "Cerrar VS Code" })
 end
 
--- NOTE: Atajos propios
+-- NOTE: Atajos propios:
 
+-- Se eliminan atajos que generen conflictos:
+vim.keymap.del("n", "<leader>l")
+
+-- Abre yazi
 vim.keymap.set("n", "<leader>fy", function()
   Snacks.terminal("yazi")
 end, { desc = "abrir terminal de yazi" })
 
 -- Atajos para LazyVim
+require("which-key").add({ "<leader>l", group = "+lazy" })
 vim.keymap.set("n", "<leader>le", "<cmd>LazyExtras<cr>", { desc = "Abre lazy Extras" })
 vim.keymap.set("n", "<leader>ll", "<cmd>Lazy<cr>", { desc = "Abre el menu lazy" })

@@ -38,3 +38,7 @@ end
 vim.keymap.set("n", "<leader>fy", function()
   Snacks.terminal("yazi")
 end, { desc = "abrir terminal de yazi" })
+
+-- Atajos para LazyVim
+vim.keymap.set("n", "<leader>le", "<cmd>LazyExtras<cr>", { desc = "Abre lazy Extras" })
+vim.keymap.set("n", "<leader>ll", "<cmd>Lazy<cr>", { desc = "Abre el menu lazy" })

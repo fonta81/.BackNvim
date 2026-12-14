@@ -39,7 +39,7 @@ if not vim.g.vscode then
   -- Se eliminan atajos que generen conflictos:
   vim.keymap.del("n", "<leader>l")
 
-  -- Abre yazi
+  -- Abre programas TUI
   vim.keymap.set("n", "<leader>fy", function()
     Snacks.terminal("yazi")
   end, { desc = "abrir terminal de yazi" })

@@ -45,6 +45,9 @@ if not vim.g.vscode then
     Snacks.terminal("yazi")
   end, { desc = "abrir terminal de yazi" })
 
+  vim.keymap.set("n", "<leader>ac", function()
+    Snacks.terminal("opencode")
+  end, { desc = "abrir terminal de opencode" })
   -- Atajos para LazyVim
   require("which-key").add({ "<leader>l", group = "+lazy" }) -- Se nombra el grupo de atajos
   vim.keymap.set("n", "<leader>le", "<cmd>LazyExtras<cr>", { desc = "Abre lazy Extras" })

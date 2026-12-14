@@ -41,7 +41,7 @@ if not vim.g.vscode then
 
   -- Abre programas TUI
   require("which-key").add({ "<leader>a", group = "+applications" }) -- Se nombra el grupo de atajos
-  vim.keymap.set("n", "<leader>fy", function()
+  vim.keymap.set("n", "<leader>ay", function()
     Snacks.terminal("yazi")
   end, { desc = "abrir terminal de yazi" })
 

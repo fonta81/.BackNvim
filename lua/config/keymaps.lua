@@ -41,6 +41,7 @@ if not vim.g.vscode then
 
   -- Abre programas TUI
   require("which-key").add({ "<leader>a", group = "+applications" }) -- Se nombra el grupo de atajos
+
   vim.keymap.set("n", "<leader>ay", function()
     Snacks.terminal("yazi")
   end, { desc = "abrir terminal de yazi" })
@@ -48,6 +49,7 @@ if not vim.g.vscode then
   vim.keymap.set("n", "<leader>ac", function()
     Snacks.terminal("opencode")
   end, { desc = "abrir terminal de opencode" })
+
   -- Atajos para LazyVim
   require("which-key").add({ "<leader>l", group = "+lazy" }) -- Se nombra el grupo de atajos
   vim.keymap.set("n", "<leader>le", "<cmd>LazyExtras<cr>", { desc = "Abre lazy Extras" })

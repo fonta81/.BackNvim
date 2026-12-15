@@ -1,5 +1,5 @@
 return {
-  -- NOTE: hidden files
+  -- NOTE: hidden files and ignored
   {
     "folke/snacks.nvim",
     opts = {

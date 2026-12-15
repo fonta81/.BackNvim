@@ -33,24 +33,39 @@ if vim.g.vscode then
   end, { desc = "Cerrar VS Code" })
 end
 
--- NOTE: Atajos propios:
+-- NOTE: Atajos de nvim:
 
 if not vim.g.vscode then
-  -- Se eliminan atajos que generen conflictos:
-  vim.keymap.del("n", "<leader>l")
-
-  -- Abre programas TUI
+  -- NOTE: programas TUI
   require("which-key").add({ "<leader>a", group = "+applications" }) -- Se nombra el grupo de atajos
 
   vim.keymap.set("n", "<leader>ay", function()
-    Snacks.terminal("yazi")
+    Snacks.terminal.open("yazi", {
+      win = {
+        position = "right",
+        width = 0.4,
+        height = 0.9,
+        border = "rounded",
+      },
+    })
   end, { desc = "abrir terminal de yazi" })
 
   vim.keymap.set("n", "<leader>ac", function()
-    Snacks.terminal("opencode")
+    Snacks.terminal.open("opencode", {
+      win = {
+        position = "right",
+        width = 0.4,
+        height = 0.9,
+        border = "rounded",
+      },
+    })
   end, { desc = "abrir terminal de opencode" })
 
-  -- Atajos para LazyVim
+  -- NOTE: Atajos para LazyVim
+
+  -- Se eliminan atajos que generen conflictos:
+  vim.keymap.del("n", "<leader>l")
+
   require("which-key").add({ "<leader>l", group = "+lazy" }) -- Se nombra el grupo de atajos
   vim.keymap.set("n", "<leader>le", "<cmd>LazyExtras<cr>", { desc = "Abre lazy Extras" })
   vim.keymap.set("n", "<leader>ll", "<cmd>Lazy<cr>", { desc = "Abre el menu lazy" })

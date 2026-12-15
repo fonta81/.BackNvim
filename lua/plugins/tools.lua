@@ -1,10 +1,11 @@
 return {
-  -- NOTE: hidden files
+  -- NOTE: hidden files and ignored
   {
     "folke/snacks.nvim",
     opts = {
       picker = {
         hidden = true,
+        ignored = true,
       },
     },
   },

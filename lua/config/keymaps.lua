@@ -54,7 +54,14 @@ if not vim.g.vscode then
   end, { desc = "abrir terminal de yazi" })
 
   vim.keymap.set("n", "<leader>ac", function()
-    Snacks.terminal("opencode")
+    Snacks.terminal.open("opencode", {
+      win = {
+        position = "right",
+        width = 0.4,
+        height = 0.9,
+        border = "rounded",
+      },
+    })
   end, { desc = "abrir terminal de opencode" })
 
   -- Atajos para LazyVim

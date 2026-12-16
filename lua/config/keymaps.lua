@@ -72,5 +72,7 @@ if not vim.g.vscode then
 end
 
 -- NOTE: atajos generales
+
+require("which-key").add({ "<leader>D", group = "+everything" }) -- Se nombra el grupo de atajos
 vim.keymap.set("n", "<leader>y", "<cmd>%y<cr>", { desc = "copy everything" })
 vim.keymap.set("n", "<leader>D", "<cmd>%d<cr>", { desc = "delete everything" })

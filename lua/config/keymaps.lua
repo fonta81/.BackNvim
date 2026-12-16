@@ -70,3 +70,7 @@ if not vim.g.vscode then
   vim.keymap.set("n", "<leader>le", "<cmd>LazyExtras<cr>", { desc = "Abre lazy Extras" })
   vim.keymap.set("n", "<leader>ll", "<cmd>Lazy<cr>", { desc = "Abre el menu lazy" })
 end
+
+-- NOTE: atajos generales
+vim.keymap.set("n", "<leader>y", "<cmd>%y<cr>", { desc = "copy everything" })
+vim.keymap.set("n", "<leader>D", "<cmd>%d<cr>", { desc = "delete everything" })

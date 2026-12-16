@@ -70,3 +70,13 @@ if not vim.g.vscode then
   vim.keymap.set("n", "<leader>le", "<cmd>LazyExtras<cr>", { desc = "Abre lazy Extras" })
   vim.keymap.set("n", "<leader>ll", "<cmd>Lazy<cr>", { desc = "Abre el menu lazy" })
 end
+
+-- NOTE: atajos generales
+
+if not vim.g.vscode then -- codium (vscode) omite la linea problematica
+  require("which-key").add({ "<leader>D", group = "+everything" }) -- Se nombra el grupo de atajos
+end
+
+vim.keymap.set("n", "<leader>Dy", "<cmd>%y<cr>", { desc = "copy everything" })
+vim.keymap.set("n", "<leader>Dd", "<cmd>%d<cr>", { desc = "delete everything" })
+vim.keymap.set("n", "<leader>Ds", "<cmd>delmarks!<cr>", { desc = "delete everything" })

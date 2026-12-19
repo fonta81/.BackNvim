@@ -61,6 +61,16 @@ if not vim.g.vscode then
     })
   end, { desc = "abrir terminal de opencode" })
 
+  vim.keymap.set("n", "<leader>ac", function()
+    Snacks.terminal.open("agy", {
+      win = {
+        position = "right",
+        width = 0.4,
+        height = 0.9,
+        border = "rounded",
+      },
+    })
+  end, { desc = "abrir terminal de opencode" })
   -- NOTE: Atajos para LazyVim
 
   -- Se eliminan atajos que generen conflictos:

@@ -62,7 +62,7 @@ if not vim.g.vscode then
   end, { desc = "abrir terminal de opencode" })
 
   vim.keymap.set("n", "<leader>ac", function()
-    Snacks.terminal.open("agy", {
+    Snacks.terminal.open("copilot", {
       win = {
         position = "right",
         width = 0.4,

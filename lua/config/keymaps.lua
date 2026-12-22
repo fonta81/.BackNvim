@@ -70,7 +70,7 @@ if not vim.g.vscode then
         border = "rounded",
       },
     })
-  end, { desc = "abrir terminal de opencode" })
+  end, { desc = "abrir terminal de copilot" })
   -- NOTE: Atajos para LazyVim
 
   -- Se eliminan atajos que generen conflictos:

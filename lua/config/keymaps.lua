@@ -50,7 +50,7 @@ if not vim.g.vscode then
     })
   end, { desc = "abrir terminal de yazi" })
 
-  vim.keymap.set("n", "<leader>ac", function()
+  vim.keymap.set("n", "<leader>ao", function()
     Snacks.terminal.open("opencode", {
       win = {
         position = "right",

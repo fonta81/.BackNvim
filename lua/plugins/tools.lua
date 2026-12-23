@@ -13,7 +13,7 @@ return {
     "stevearc/aerial.nvim",
     opts = {
       layout = {
-        max_width = { 40, 0.2 },
+        max_width = { 60, 0.3 },
       },
     },
   },

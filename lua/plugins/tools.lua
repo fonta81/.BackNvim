@@ -9,4 +9,12 @@ return {
       },
     },
   },
+  {
+    "stevearc/aerial.nvim",
+    opts = {
+      layout = {
+        max_width = { 90, 0.4 },
+      },
+    },
+  },
 }

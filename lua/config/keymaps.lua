@@ -89,4 +89,4 @@ end
 
 vim.keymap.set("n", "<leader>Dy", "<cmd>%y<cr>", { desc = "copy everything" })
 vim.keymap.set("n", "<leader>Dd", "<cmd>%d<cr>", { desc = "delete everything" })
-vim.keymap.set("n", "<leader>Ds", "<cmd>delmarks!<cr>", { desc = "remove all marks" })
+vim.keymap.set("n", "<leader>Dm", "<cmd>delmarks!<cr>", { desc = "remove all marks" })

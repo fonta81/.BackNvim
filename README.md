@@ -37,6 +37,12 @@ This project utilizes the modular structure and configuration management approac
 
 ## Installation
 
+### Requirements
+
+- [Neovim](https://neovim.io/) >= 0.11.2 built with LuaJIT
+- Git >= 2.19.0
+- A C compiler for `nvim-treesitter` (see [requirements](https://github.com/nvim-treesitter/nvim-treesitter#requirements))
+
 Ensure you have Neovim installed. Copy the contents of this repository to your `~/.config/nvim/` directory.
 
 ```bash

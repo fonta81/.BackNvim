@@ -37,11 +37,37 @@ This project utilizes the modular structure and configuration management approac
 
 ## Installation
 
-Ensure you have Neovim installed. Copy the contents of this repository to your `~/.config/nvim/` directory.
+### Requirements
 
-```bash
-cp -r . ~/.config/nvim/
-```
+- [Neovim](https://neovim.io/) >= 0.11.2 built with LuaJIT
+- Git >= 2.19.0
+- A C compiler for `nvim-treesitter` (see [requirements](https://github.com/nvim-treesitter/nvim-treesitter#requirements))
+
+### Setup
+
+1. If you already have a Neovim configuration, back it up:
+
+   ```bash
+   mv ~/.config/nvim ~/.config/nvim.bak
+   ```
+
+2. Clone this repository:
+
+   ```bash
+   git clone https://github.com/fonta81/.BackNvim.git ~/.config/nvim
+   ```
+
+3. Start Neovim; `lazy.nvim` will install the plugins automatically:
+
+   ```bash
+   nvim
+   ```
+
+4. Restore the plugin versions pinned in `lazy-lock.json`:
+
+   ```vim
+   :Lazy restore
+   ```
 
 ---
 

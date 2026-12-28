@@ -1,7 +1,7 @@
 -- Se usa jk para salir del modo insert
 vim.keymap.set("i", "jk", "<Esc>", { desc = "Salir de Modo Edición" })
 
--- NOTE: atajos de codium y vscode
+-- NOTE: atajos de vscode
 
 if vim.g.vscode then
   local vscode = require("vscode")
@@ -83,7 +83,7 @@ end
 
 -- NOTE: atajos generales
 
-if not vim.g.vscode then -- codium (vscode) omite la linea problematica
+if not vim.g.vscode then -- vscode omite la linea problematica
   require("which-key").add({ "<leader>D", group = "+everything" }) -- Se nombra el grupo de atajos
 end
 

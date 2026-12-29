@@ -1,8 +1,5 @@
-tt.*
-.tests
+# Neovim helptags
 doc/tags
-debug
-.repro
-foo.*
+
+# Logs
 *.log
-data
